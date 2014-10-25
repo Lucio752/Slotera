@@ -18,7 +18,7 @@
 				<button type="submit" class="btn btn-primary">
 					{% trans "Confirm" %}
 				</button>
-				<a href="{% url "control:event.items.properties" organizer=request.event.organizer.slug event=request.event.slug %}" class="btn btn-default">
+				<a href="{% url "control:event.items.questions" organizer=request.event.organizer.slug event=request.event.slug %}" class="btn btn-default">
 					{% trans "Cancel" %}
 				</a>
 			</div>
