@@ -8,6 +8,10 @@
 		{% bootstrap_field form.email %}
 		{% bootstrap_field form.password %}
 		<div class="form-group buttons">
+            <a href="{% url "control:auth.register" %}" class="btn btn-link">
+                {% trans "Register" %}
+            </a>
+
 			<button type="submit" class="btn btn-primary">
 				{% trans "Log in" %}
 			</button>
