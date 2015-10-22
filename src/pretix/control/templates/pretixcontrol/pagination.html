@@ -1,10 +1,11 @@
 {% load i18n %}
+{% load urlreplace %}
 {% if is_paginated %}
     <nav class="text-center">
         <ul class="pagination">
             {% if page_obj.has_previous %}
                 <li>
-                    <a href="?page={{ page_obj.previous_page_number }}">
+                    <a href="?{% url_replace request 'page' page_obj.previous_page_number %}">
                         <span>&laquo;</span>
                     </a>
                 </li>
@@ -16,7 +17,7 @@
             </a></li>
             {% if page_obj.has_next %}
                 <li>
-                    <a href="?page={{ page_obj.next_page_number }}">
+                        <a href="?{% url_replace request 'page' page_obj.next_page_number %}">
                         <span>&raquo;</span>
                     </a>
                 </li>
