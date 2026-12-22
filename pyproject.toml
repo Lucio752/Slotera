@@ -100,7 +100,7 @@ dependencies = [
   "ua-parser==1.0.*",
   "vobject==0.9.*",
   "webauthn==3.0.*",
-  "zeep==4.3.*"
+  "zeep==5.0.*"
 ]
 
 [project.optional-dependencies]
