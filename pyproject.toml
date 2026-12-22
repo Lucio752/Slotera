@@ -58,7 +58,7 @@ dependencies = [
   "django-scopes==2.2.*",
   "django-statici18n==2.8.*",
   "djangorestframework>=3.18.3",
-  "drf_ujson2==1.7.*",
+  "drf_ujson2==1.8.*",
   "geoip2==5.*",
   "isoweek",
   "jsonschema",
